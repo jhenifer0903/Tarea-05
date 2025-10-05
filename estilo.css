@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    font-size: 50px;
+}
+h2{
+    font-style: italic;
+}
+h3{
+    color: blue;
+    text-decoration: underline;
+}
+hr{
+    border: 1px solid black;
+}
+body{
+    background-color: rgb(61, 53, 53);
+}
+#contenedor{
+    border: 1px solid grey;
+    border-radius: 10px;
+    width: 90%;
+    margin: 25px auto;
+    padding: 10px;
+    background-color: rgb(213, 197, 174);
+}
+#cabecera{
+    height: 150px;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    overflow-y: hidden;
+
+}
+#tirulo{
+    width: 30%;
+}
+#menu{
+    width: 70%;
+}
+#menu ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#menu ul li{
+    padding: 5px;
+    margin: 10px;
+}
+#menu ul li a{
+    text-decoration: none;
+    padding: 5px 10px;
+    text-transform: uppercase;
+}
+#menu ul li a:hover{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+#contenido{
+    margin: 10px;
+    border: 1px solid gray;
+    overflow-y: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    border-radius: 20px;
+}
+#contenido img{
+    height: 150px;
+    margin: 10px;
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    box-shadow: 10px 8px 7px;
+}
+#peliculas{
+    padding: 10px;
+    margin: 10px;
+}
+.films{
+    margin: 10px;
+    padding-left: 20px;
+}
+.films h3{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.films ol li{
+    margin: 10px 0 10px;
+}
